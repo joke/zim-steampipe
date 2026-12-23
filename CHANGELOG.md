@@ -1,5 +1,22 @@
 # Changelog
 
+## [2.0.0](https://github.com/joke/zim-steampipe/compare/v1.1.1...v2.0.0) (2026-12-23)
+
+
+### ⚠ BREAKING CHANGES
+
+* the module now loads only if the tool is on PATH when the shell starts. Setups that rely on asdf with direnv, without asdf shims on PATH, no longer get completions or init scripts.
+
+### Features
+
+* remove the asdf fallback ([b866682](https://github.com/joke/zim-steampipe/commit/b866682d20d9b2a0c1446825cfb9c0e333ac846f))
+
+
+### Bug Fixes
+
+* regenerate cached files reliably ([875f948](https://github.com/joke/zim-steampipe/commit/875f948e32f14a1d9c686557122bef8086c6f85f))
+* skip dotfiles in the zsh hooks ([34d16eb](https://github.com/joke/zim-steampipe/commit/34d16ebac8d24ec90f0cb3c715441c47498d4e37))
+
 ## [1.1.1](https://github.com/joke/zim-steampipe/compare/v1.1.0...v1.1.1) (2023-03-12)
 
 
