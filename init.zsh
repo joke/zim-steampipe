@@ -1,7 +1,6 @@
-((${+commands[steampipe]} || ${+commands[asdf]} && ${+functions[_direnv_hook]})) && () {
+((${+commands[steampipe]})) && () {
 
-  local command=${commands[steampipe]:-"$(${commands[asdf]} which steampipe 2>/dev/null)"}
-  [[ -z $command ]] && return 1
+  local command=${commands[steampipe]}
 
   local compfile=$1/functions/_steampipe
   if [[ ! -e $compfile || $compfile -ot $command ]]; then
